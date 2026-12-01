@@ -17,7 +17,6 @@
 <p align="center">
   <a href="https://linkedin.com/in/alampoortharun-singh"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" /></a>
   <a href="mailto:alampoortharunsingh@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://img.shields.io/github/followers/TharunSinghAlampoor?style=for-the-badge&logo=github&labelColor=0d1117&color=58a6ff" />
 </p>
 
 ---
@@ -37,7 +36,6 @@
 | Frontend | React, Vite, Tailwind CSS, React Router, Axios, Recharts |
 | Databases | MySQL, PostgreSQL |
 
-
 </div>
 
 ---
@@ -55,12 +53,10 @@
 
 ---
 
-<h2 align="center">Experience & Education</h2>
+<h2 align="center">Experience</h2>
 
 <p align="center">
   <b>Java Full-Stack Developer Intern</b>, KodNest, Bangalore<br/>
-  <b>B.Tech in Computer Science (Data Science)</b>, Audisankara College of Engineering and Technology<br/>
-  2022 to 2026 · CGPA 8.5
 </p>
 
 ---
@@ -68,7 +64,21 @@
 <h2 align="center">GitHub Activity</h2>
 
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=TharunSinghAlampoor&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" />
+  <a href="https://github.com/TharunSinghAlampoor">
+    <img height="170" src="https://streak-stats.demolab.com?user=TharunSinghAlampoor&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub streak" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/TharunSinghAlampoor">
+    <img src="https://ghchart.rshah.org/58a6ff/TharunSinghAlampoor" alt="GitHub contribution calendar" width="90%" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/TharunSinghAlampoor?style=for-the-badge&logo=github&labelColor=0d1117&color=58a6ff" />
+  <a href="https://github.com/TharunSinghAlampoor?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View_All-0d1117?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/TharunSinghAlampoor?tab=overview"><img src="https://img.shields.io/badge/Full_Activity-Open-58a6ff?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 ---
