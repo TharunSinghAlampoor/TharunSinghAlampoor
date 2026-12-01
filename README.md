@@ -7,7 +7,7 @@
 <p align="center">
   I build end-to-end web applications, from REST APIs and databases to responsive React interfaces.<br/>
   I have worked on e-commerce, healthcare and management systems, and I like adding practical AI features<br/>
-  such as RAG chatbots.
+  such as chatbots.
 </p>
 
 <p align="center">
@@ -96,7 +96,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=400&size=17&pause=1800&color=C9D1D9&center=true&vCenter=true&width=640&lines=Building+and+deploying+full-stack+projects+end+to+end;Improving+the+accuracy+of+AI+features+in+my+healthcare+platform;Learning+cloud+deployment+and+DevOps+practices" alt="currently working on" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=400&size=17&pause=1800&color=C9D1D9&center=true&vCenter=true&width=640&lines=Building+and+deploying+full-stack+projects+end+to+end;Learning+Java+and+Python+practices;Learning+deployment+practices" alt="currently working on" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2dd4bf,50:134e5e,100:0f2027&height=100&section=footer" width="100%" />
