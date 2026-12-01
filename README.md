@@ -7,11 +7,11 @@
 <p align="center">
   I build end-to-end web applications, from REST APIs and databases to responsive React interfaces.<br/>
   I have worked on e-commerce, healthcare and management systems, and I like adding practical AI features<br/>
-  such as chatbots.
+  such as RAG chatbots.
 </p>
 
 <p align="center">
-  📍 Bangalore, India · Open to full-stack and frontend roles in Bangalore
+  📍 Andhra Pradesh, India · Open to full-stack and frontend roles in Bangalore
 </p>
 
 <p align="center">
@@ -50,7 +50,7 @@
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| **[Sanjeevani Healthcare Platform](https://github.com/TharunSinghAlampoor/Team-RR-Sanjeevani)** | Medical equipment and pharmaceutical e-commerce platform with prescription workflows, Razorpay payments, OTP login, PDF invoices, an admin portal with role-based access control, and a multilingual RAG healthcare chatbot | Java, Spring Boot, Spring Security, MySQL, React, Vite |
+| **[Sanjeevani Healthcare Platform](https://github.com/TharunSinghAlampoor/REPO-NAME)** | Medical equipment and pharmaceutical e-commerce platform with prescription workflows, Razorpay payments, OTP login, PDF invoices, an admin portal with role-based access control, and a multilingual RAG healthcare chatbot | Java, Spring Boot, Spring Security, MySQL, React, Vite |
 | **[AI-Powered Multi-Disease Prediction System](https://github.com/TharunSinghAlampoor/REPO-NAME)** | Healthcare system that uses multiple machine learning models for disease prediction, with secure authentication and real-time updates | FastAPI, PostgreSQL, SQLAlchemy, WebSockets, JWT |
 
 </div>
@@ -69,6 +69,11 @@
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=1500&pause=1000&color=2DD4BF&center=true&vCenter=true&repeat=false&width=500&height=45&lines=GitHub+Activity" alt="GitHub Activity" />
+</p>
+
+<p align="center">
+  <img src="./profile/stats.svg" alt="GitHub stats" height="170" />
+  <img src="./profile/top-langs.svg" alt="Top languages" height="170" />
 </p>
 
 <p align="center">
@@ -96,7 +101,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=400&size=17&pause=1800&color=C9D1D9&center=true&vCenter=true&width=640&lines=Building+and+deploying+full-stack+projects+end+to+end;Learning+Java+and+Python+practices;Learning+deployment+practices" alt="currently working on" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=400&size=17&pause=1800&color=C9D1D9&center=true&vCenter=true&width=640&lines=Building+and+deploying+full-stack+projects+end+to+end;Improving+the+accuracy+of+AI+features+in+my+healthcare+platform;Learning+cloud+deployment+and+DevOps+practices" alt="currently working on" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2dd4bf,50:134e5e,100:0f2027&height=100&section=footer" width="100%" />
