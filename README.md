@@ -16,7 +16,8 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/alampoortharun-singh"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" /></a>
-  <a href="mailto:tharunsingh851@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:alampoortharunsingh@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img src="https://img.shields.io/github/followers/TharunSinghAlampoor?style=for-the-badge&logo=github&labelColor=0d1117&color=58a6ff" />
 </p>
 
 ---
@@ -34,9 +35,8 @@
 | Languages | Java, Python, JavaScript (ES6+), SQL, HTML5, CSS3 |
 | Backend | Spring Boot, Spring Security, Spring Data JPA / Hibernate, FastAPI, SQLAlchemy, REST APIs, JWT authentication, WebSockets |
 | Frontend | React, Vite, Tailwind CSS, React Router, Axios, Recharts |
-| Databases | PostgreSQL, MySQL |
-| AI / ML | ML prediction models, RAG chatbots, Hugging Face Inference API |
-| Tools | Git, GitHub, Maven, Postman, Vercel |
+| Databases | MySQL, PostgreSQL |
+
 
 </div>
 
@@ -50,8 +50,6 @@
 |---|---|---|
 | **[Sanjeevani Healthcare Platform](https://github.com/TharunSinghAlampoor/REPO-NAME)** | Medical equipment and pharmaceutical e-commerce platform with prescription workflows, Razorpay payments, OTP login, PDF invoices, an admin portal with role-based access control, and a multilingual RAG healthcare chatbot | Java, Spring Boot, Spring Security, MySQL, React, Vite |
 | **[AI-Powered Multi-Disease Prediction System](https://github.com/TharunSinghAlampoor/REPO-NAME)** | Healthcare system that uses multiple machine learning models for disease prediction, with secure authentication and real-time updates | FastAPI, PostgreSQL, SQLAlchemy, WebSockets, JWT |
-| **[HRMS](https://github.com/TharunSinghAlampoor/REPO-NAME)** | Human Resource Management System for managing employees and HR workflows | React, Java, MySQL |
-| **[Sales Savvy](https://github.com/TharunSinghAlampoor/REPO-NAME)** | SaaS-style e-commerce sales tracker with authentication and data visualization dashboards | React, Vite, Tailwind CSS, Recharts |
 
 </div>
 
@@ -71,24 +69,6 @@
 
 <p align="center">
   <img height="170" src="https://streak-stats.demolab.com?user=TharunSinghAlampoor&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" />
-</p>
-
-<p align="center">
-  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="GitHub profile details" width="90%" />
-</p>
-
-<p align="center">
-  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" width="48%" />
-  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top languages by commits" width="48%" />
-</p>
-
-<p align="center">
-  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repositories per language" width="48%" />
-  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive time" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/TharunSinghAlampoor/TharunSinghAlampoor/output/github-snake.svg" alt="contribution snake" width="100%" />
 </p>
 
 ---
