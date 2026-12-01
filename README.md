@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  📍 Andhra Pradesh, India · Open to full-stack and frontend roles in Bangalore
+  📍 Bangalore, India · Open to full-stack and frontend roles in Bangalore
 </p>
 
 <p align="center">
