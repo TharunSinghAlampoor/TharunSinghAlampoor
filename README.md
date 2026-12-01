@@ -7,11 +7,11 @@
 <p align="center">
   I build end-to-end web applications, from REST APIs and databases to responsive React interfaces.<br/>
   I have worked on e-commerce, healthcare and management systems, and I like adding practical AI features<br/>
-  such as RAG chatbots.
+  such as chatbots.
 </p>
 
 <p align="center">
-  📍 Andhra Pradesh, India · Open to full-stack and frontend roles in Bangalore
+  📍 Bangalore, India · Open to full-stack and frontend roles in Bangalore
 </p>
 
 <p align="center">
@@ -72,8 +72,8 @@
 </p>
 
 <p align="center">
-  <img src="./profile/stats.svg" alt="GitHub stats" height="170" />
-  <img src="./profile/top-langs.svg" alt="Top languages" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api?username=TharunSinghAlampoor&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2DD4BF&text_color=C9D1D9&icon_color=2DD4BF&ring_color=2DD4BF" alt="GitHub stats" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=TharunSinghAlampoor&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=2DD4BF&text_color=C9D1D9" alt="Top languages" height="170" />
 </p>
 
 <p align="center">
