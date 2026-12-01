@@ -50,7 +50,7 @@
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| **[Sanjeevani Healthcare Platform](https://github.com/TharunSinghAlampoor/REPO-NAME)** | Medical equipment and pharmaceutical e-commerce platform with prescription workflows, Razorpay payments, OTP login, PDF invoices, an admin portal with role-based access control, and a multilingual RAG healthcare chatbot | Java, Spring Boot, Spring Security, MySQL, React, Vite |
+| **[Sanjeevani Healthcare Platform](https://github.com/TharunSinghAlampoor/Team-RR-Sanjeevani)** | Medical equipment and pharmaceutical e-commerce platform with prescription workflows, Razorpay payments, OTP login, PDF invoices, an admin portal with role-based access control, and a multilingual RAG healthcare chatbot | Java, Spring Boot, Spring Security, MySQL, React, Vite |
 | **[AI-Powered Multi-Disease Prediction System](https://github.com/TharunSinghAlampoor/REPO-NAME)** | Healthcare system that uses multiple machine learning models for disease prediction, with secure authentication and real-time updates | FastAPI, PostgreSQL, SQLAlchemy, WebSockets, JWT |
 
 </div>
